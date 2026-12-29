@@ -1,0 +1,9 @@
+Package: com.shady.topfade
+Name: TopFade
+Depends: mobilesubstrate, preferenceloader
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: A soft fade at the top of the screen in selected apps.
+Maintainer: Shady
+Author: Shady
+Section: Tweaks
